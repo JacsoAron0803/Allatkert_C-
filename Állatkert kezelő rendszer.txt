@@ -1,0 +1,31 @@
+Állatkert kezelő rendszer
+
+Allat- abstract alaposztály
+Gerinces- abstract --Madár Emlős
+Gerinctelen- abstract -- Puhatestű -- Ízeltlábú
+
+Gondozo-- osztaly
+Allatkert --osztaly
+
+Allat: 
+ID
+Név
+Kor
+Súly
+
+Gondozo:
+ID
+Név
+Kor
+Gondozott_Állat
+Korbevezet-e? true vagy false
+
+Allatkert:
+ID
+Város
+Cím
+Befogadóképesség
+Alapterület
+Jegyár
+Nyitvatartás
+
